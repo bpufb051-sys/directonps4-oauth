@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><title>DIRECTONPS4 Kick</title></head>
+<body style="font-family:sans-serif;background:#0D0D12;color:#fff;text-align:center;padding-top:60px">
+  <h2>DIRECTONPS4</h2>
+  <p>Volviendo a la app...</p>
+  <a id="link" href="#" style="color:#53FC18">Toca aquí si no se abre la app</a>
+  <script>
+    var target = "directonps4://kick/callback" + window.location.search;
+    document.getElementById("link").href = target;
+    window.location.replace(target);
+  </script>
+</body>
+</html>
